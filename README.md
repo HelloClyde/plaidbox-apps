@@ -30,22 +30,12 @@ AMD INFOZ 测试版。L4 伴生服务运行原生 mGBA，Chromium 负责 Canvas 
 安装包包含前端源码。前端按 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 分发。[PlaidBox SDK](https://github.com/jiahao2333/PlaidBox-Apps) 用于打包。安装包 native-source 提供伴生服务源码与构建脚本。[mGBA 0.10.5](https://github.com/mgba-emu/mgba/tree/0.10.5) 采用 MPL-2.0。PeerJS 1.5.5 和 qrcode-generator 1.4.4 按 MIT 许可分发。项目与 Tesla 无隶属关系。
 
 
-## GAM4980 · 0.1.0
+## GAM4980 · 0.1.1
 
-[安装包](pkgs/pocket.gam-0.1.0.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
+[安装包](pkgs/pocket.gam-0.1.1.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
 
-**三个预设是入口，安装包不含游戏或词典 ROM。** 使用自己有权使用的文件，放在 U 盘任意普通子目录，建议使用以下布局。
+首次启动自动载入《伏魔记》《三国霸业》（正式版）《魔塔》及两份词典系统文件，无需先插 U 盘。已有本地系统文件和即时存档会保留。游戏及系统数据的权利归各自权利人，模拟器的开源许可证不覆盖这些数据。
 
-```text
-GAM4980/
-  8.BIN
-  E.BIN
-  伏魔记.gam
-  三国霸业.gam
-  魔塔.gam
-  其他游戏.gam
-```
+点「扫描 U 盘」或按 RB 可识别额外 .gam 文件（最大 1920 KiB），点开后缓存。请勿混放多套同名系统文件。仅扫描 /mnt/usb，不写 U 盘。A 确认、B 返回、L/R 翻页、Y 暂停、X 放大、LT/RT 即时存读档、Start + Select 回游戏库。退出前手动即时存档，清除站点数据可能丢失游戏及进度。
 
-两个 BIN 各 2 MiB。点「扫描 U 盘」或按 RB，系统文件和同名预设自动导入，额外 .gam（最大 1920 KiB）点开后缓存。请勿混放多套同名系统文件。仅扫描 /mnt/usb，不写 U 盘。A 确认、B 返回、L/R 翻页、Y 暂停、X 放大、LT/RT 即时存读档、Start + Select 回游戏库。退出前手动即时存档，清除站点数据可能丢失游戏及进度。
-
-核心来自 [GAM4980](https://github.com/ThisBoringWorld/gam4980/tree/eeaa531b55e7127ab4b5e0bdc5ceba686df59c6a)，按 GPL-3.0 提供修改后的源码和许可。前端按 AGPL-3.0 分发。安装包内 native-source 提供完整伴生服务源码及 Linux 构建脚本。模拟器测试采用自制 6502 样例，未验证原版游戏和声音。
+核心来自 [GAM4980](https://github.com/ThisBoringWorld/gam4980/tree/eeaa531b55e7127ab4b5e0bdc5ceba686df59c6a)，按 GPL-3.0 提供修改后的源码和许可。前端按 AGPL-3.0 分发。安装包内 native-source 提供完整伴生服务源码及 Linux 构建脚本。已在 Linux Chromium 测试三款游戏启动和即时存读档，未验证全流程及声音。
