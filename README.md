@@ -12,11 +12,13 @@ https://raw.githubusercontent.com/HelloClyde/plaidbox-apps/main/index.json
 ed9f19b16bb56d105a97cba7444e52f22a1436d4a6ebfad97ce8d77ededa1ab5
 ```
 
-## Pocket GBA · 0.3.2
+## Pocket GBA · 0.4.0
 
-[安装包](pkgs/pocket.gba-0.3.2.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
+[安装包](pkgs/pocket.gba-0.4.0.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
 
-AMD INFOZ 测试版。L4 伴生服务运行原生 mGBA，Chromium 负责 Canvas 画面、音频和输入，无 SDL 窗口。需要受信任的伴生服务权限，不申请网页 Root 命令接口。服务仅监听本机，降权后加载游戏。若显示「L4 服务未连接」，请检查安装源信任状态和伴生进程。原生版即时存档与 [旧版 0.2.1](pkgs/pocket.gba-0.2.1.tpkg.tar.gz) 不通用，保留旧数据库并尝试导入游戏缓存。请勿清除站点数据。
+AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、音频和输入，无 SDL 窗口。本版使用 PlaidBox L4 的 host.root_exec 桥接和 fs.usb_media 权限，移除了常驻服务。打开游戏库不启动核心。点击游戏或扫描 U 盘时，页面调用包内启动助手，助手只接受启动动作和本机页面端口。核心降权后处理游戏和 U 盘文件。返回游戏库会暂停本局，页面可见时保留进度。请先即时存档，再点「退出游戏」并确认。退出或页面隐藏后约 90 秒无请求，核心自动结束，未存档进度可能丢失。
+
+原生版即时存档与 [旧版 0.2.1](pkgs/pocket.gba-0.2.1.tpkg.tar.gz) 不通用，保留旧数据库并尝试导入游戏缓存。请勿清除站点数据。
 
 目录来自 [GBA Homebrew Hub](https://github.com/gbadev-org/games)，中文标题是便于选游戏的译名，游戏原文语言各异。各作品版权属于原作者，按原作品授权使用。安装包内没有商业 ROM。
 
@@ -27,15 +29,17 @@ AMD INFOZ 测试版。L4 伴生服务运行原生 mGBA，Chromium 负责 Canvas 
 - 在系统中配对标准蓝牙手柄后，按键激活。方向键或左摇杆选择，A 开始，B 返回。游戏中 Y 暂停，X 切换大画面，LT 存档，RT 读档，Start + Select 返回游戏库。手柄断开时暂停。需要 Chromium 能通过 Gamepad API 看到手柄。
 - 仅供后排乘客在独占后屏环境下使用。行车权限是应用级，后排显示和断连处理均依赖外部插件。应用无法检测屏幕归属。桌面测试版，未经实车验证。
 
-安装包包含前端源码。前端按 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 分发。[PlaidBox SDK](https://github.com/jiahao2333/PlaidBox-Apps) 用于打包。安装包 native-source 提供伴生服务源码与构建脚本。[mGBA 0.10.5](https://github.com/mgba-emu/mgba/tree/0.10.5) 采用 MPL-2.0。PeerJS 1.5.5 和 qrcode-generator 1.4.4 按 MIT 许可分发。项目与 Tesla 无隶属关系。
+安装包包含前端源码。前端按 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 分发。[PlaidBox SDK](https://github.com/jiahao2333/PlaidBox-Apps) 用于打包。安装包 native-source 提供按需启动核心源码与构建脚本。[mGBA 0.10.5](https://github.com/mgba-emu/mgba/tree/0.10.5) 采用 MPL-2.0。PeerJS 1.5.5 和 qrcode-generator 1.4.4 按 MIT 许可分发。项目与 Tesla 无隶属关系。
 
 
-## GAM4980 · 0.1.4
+## GAM4980 · 0.2.0
 
-[安装包](pkgs/pocket.gam-0.1.4.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
+[安装包](pkgs/pocket.gam-0.2.0.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
+
+本版使用 PlaidBox L4 的 host.root_exec 桥接和 fs.usb_media 权限，移除了常驻服务。打开游戏库不启动核心。点击游戏或扫描 U 盘时，页面调用包内启动助手，助手只接受启动动作和本机页面端口。核心降权后处理游戏和 U 盘文件。返回游戏库会暂停本局，页面可见时保留进度。请先即时存档，再点「退出游戏」并确认。退出或页面隐藏后约 90 秒无请求，核心自动结束，未存档进度可能丢失。
 
 游戏底栏点「配色」可在纸白、纯黑白和夜间之间切换，自动记住选择。首次启动自动载入《伏魔记》《三国霸业》（正式版）《魔塔》及两份词典系统文件，无需先插 U 盘。已有本地系统文件和即时存档会保留。游戏及系统数据的权利归各自权利人，模拟器的开源许可证不覆盖这些数据。
 
 点「扫描 U 盘」或按 RB 可识别额外 .gam 文件（最大 1920 KiB），点开后缓存。请勿混放多套同名系统文件。仅扫描 /mnt/usb，不写 U 盘。A 确认、B 返回、L/R 翻页、Y 暂停、X 放大、LT/RT 即时存读档、Start + Select 回游戏库。退出前手动即时存档，清除站点数据可能丢失游戏及进度。
 
-核心来自 [GAM4980](https://github.com/ThisBoringWorld/gam4980/tree/eeaa531b55e7127ab4b5e0bdc5ceba686df59c6a)，按 GPL-3.0 提供修改后的源码和许可。前端按 AGPL-3.0 分发。安装包内 native-source 提供完整伴生服务源码及 Linux 构建脚本。已在 Linux Chromium 测试三款游戏启动和即时存读档，未验证全流程及声音。
+核心来自 [GAM4980](https://github.com/ThisBoringWorld/gam4980/tree/eeaa531b55e7127ab4b5e0bdc5ceba686df59c6a)，按 GPL-3.0 提供修改后的源码和许可。前端按 AGPL-3.0 分发。安装包内 native-source 提供完整按需启动核心源码及 Linux 构建脚本。已在 Linux Chromium 测试三款游戏启动和即时存读档，未验证全流程及声音。
