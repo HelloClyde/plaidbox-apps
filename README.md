@@ -14,9 +14,9 @@ ed9f19b16bb56d105a97cba7444e52f22a1436d4a6ebfad97ce8d77ededa1ab5
 
 两个核心按需启动，尝试为宿主机及 Chromium 的两种网络环境分别建立回环监听。启动日志中的 READY 标明监听位置，PING authenticated 表示收到首个通过验证的探测请求。设计参考 [Root Cockpit](https://github.com/jiahao2333/PlaidBox-Apps/blob/main/src/cockpit_daemon.c) 和 [CarPlay](https://github.com/jiahao2333/PlaidBox-Apps/blob/main/src/carplay-d/src/netns.rs)。
 
-## Pocket GBA · 0.4.2
+## Pocket GBA · 0.4.3
 
-[安装包](pkgs/pocket.gba-0.4.2.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
+[安装包](pkgs/pocket.gba-0.4.3.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
 
 AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、音频和输入，无 SDL 窗口。本版使用 PlaidBox L4 的 host.root_exec 桥接和 fs.usb_media 权限，移除了常驻服务。打开游戏库不启动核心。点击游戏或扫描 U 盘时，页面调用包内启动助手，助手只接受启动动作和本机页面端口。核心降权后处理游戏和 U 盘文件。返回游戏库会暂停本局，页面可见时保留进度。请先即时存档，再点「退出游戏」并确认。退出或页面隐藏后约 90 秒无请求，核心自动结束，未存档进度可能丢失。
 
