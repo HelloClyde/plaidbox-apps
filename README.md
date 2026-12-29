@@ -30,9 +30,9 @@ AMD INFOZ 测试版。L4 伴生服务运行原生 mGBA，Chromium 负责 Canvas 
 安装包包含前端源码。前端按 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 分发。[PlaidBox SDK](https://github.com/jiahao2333/PlaidBox-Apps) 用于打包。安装包 native-source 提供伴生服务源码与构建脚本。[mGBA 0.10.5](https://github.com/mgba-emu/mgba/tree/0.10.5) 采用 MPL-2.0。PeerJS 1.5.5 和 qrcode-generator 1.4.4 按 MIT 许可分发。项目与 Tesla 无隶属关系。
 
 
-## GAM4980 · 0.1.3
+## GAM4980 · 0.1.4
 
-[安装包](pkgs/pocket.gam-0.1.3.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
+[安装包](pkgs/pocket.gam-0.1.4.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
 
 游戏底栏点「配色」可在纸白、纯黑白和夜间之间切换，自动记住选择。首次启动自动载入《伏魔记》《三国霸业》（正式版）《魔塔》及两份词典系统文件，无需先插 U 盘。已有本地系统文件和即时存档会保留。游戏及系统数据的权利归各自权利人，模拟器的开源许可证不覆盖这些数据。
 
