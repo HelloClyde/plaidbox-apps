@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/HelloClyde/plaidbox-apps/main/index.json
 ed9f19b16bb56d105a97cba7444e52f22a1436d4a6ebfad97ce8d77ededa1ab5
 ```
 
-## Pocket GBA · 0.4.0
+## Pocket GBA · 0.4.1
 
-[安装包](pkgs/pocket.gba-0.4.0.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
+[安装包](pkgs/pocket.gba-0.4.1.tpkg.tar.gz) · [20 款自制游戏的中文目录与直链](catalog.json)
 
 AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、音频和输入，无 SDL 窗口。本版使用 PlaidBox L4 的 host.root_exec 桥接和 fs.usb_media 权限，移除了常驻服务。打开游戏库不启动核心。点击游戏或扫描 U 盘时，页面调用包内启动助手，助手只接受启动动作和本机页面端口。核心降权后处理游戏和 U 盘文件。返回游戏库会暂停本局，页面可见时保留进度。请先即时存档，再点「退出游戏」并确认。退出或页面隐藏后约 90 秒无请求，核心自动结束，未存档进度可能丢失。
 
@@ -32,9 +32,9 @@ AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、�
 安装包包含前端源码。前端按 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 分发。[PlaidBox SDK](https://github.com/jiahao2333/PlaidBox-Apps) 用于打包。安装包 native-source 提供按需启动核心源码与构建脚本。[mGBA 0.10.5](https://github.com/mgba-emu/mgba/tree/0.10.5) 采用 MPL-2.0。PeerJS 1.5.5 和 qrcode-generator 1.4.4 按 MIT 许可分发。项目与 Tesla 无隶属关系。
 
 
-## GAM4980 · 0.2.0
+## GAM4980 · 0.2.1
 
-[安装包](pkgs/pocket.gam-0.2.0.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
+[安装包](pkgs/pocket.gam-0.2.1.tpkg.tar.gz) · 独立 L4 应用，支持 AMD INFOZ、原生核心、Chromium 显示、触控与标准手柄。仅限外部插件独占后屏环境下的乘客使用，应用自身不判断屏幕归属。未经实车验证。
 
 本版使用 PlaidBox L4 的 host.root_exec 桥接和 fs.usb_media 权限，移除了常驻服务。打开游戏库不启动核心。点击游戏或扫描 U 盘时，页面调用包内启动助手，助手只接受启动动作和本机页面端口。核心降权后处理游戏和 U 盘文件。返回游戏库会暂停本局，页面可见时保留进度。请先即时存档，再点「退出游戏」并确认。退出或页面隐藏后约 90 秒无请求，核心自动结束，未存档进度可能丢失。
 
