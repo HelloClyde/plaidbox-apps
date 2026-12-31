@@ -67,8 +67,8 @@ AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、�
 
 使用独立配置和虚拟网卡，直接调用系统无线服务。固件权限及无线硬件可能限制热点启动或与 CarPlay 同时使用。尚未实车验证。与上游共用应用 ID，切换版本前请先关闭原热点。许可和第三方声明随包提供。
 
-## 车辆模型管理器 · 0.1.0 实验版
+## 车模库 · 0.1.1 实验版
 
-[安装包](pkgs/clyde.models-0.1.0.tpkg.tar.gz) · 仅适配 INFOZ Model Y 2026.26.200.11，需 PlaidBox L4。提供 Godot 和 Unreal 预览、引擎切换及原厂模型恢复。资源来自 [ARC10](https://github.com/981773252/tesla-usb-root-mark-panel/releases/tag/v1.0.9) 和 [Roadster Mod](https://github.com/bzmaii/roadster-mod)。
+[安装包](pkgs/clyde.models-0.1.1.tpkg.tar.gz) · 仅适配 INFOZ Model Y 2026.26.200.11，需 PlaidBox L4。提供 Godot 和 Unreal 预览、引擎切换及原厂模型恢复。资源来自 [ARC10](https://github.com/981773252/tesla-usb-root-mark-panel/releases/tag/v1.0.9) 和 [Roadster Mod](https://github.com/bzmaii/roadster-mod)。
 
 尚未实车验证。切换会重启行车可视化服务，可能短时失去画面。仅在 P 挡操作，确认显示正常后再行车。更换引擎前先恢复原厂模型，卸载前还应切回原引擎。
