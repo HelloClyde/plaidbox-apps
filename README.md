@@ -48,9 +48,9 @@ AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、�
 
 核心来自 [GAM4980](https://github.com/ThisBoringWorld/gam4980/tree/eeaa531b55e7127ab4b5e0bdc5ceba686df59c6a)，按 GPL-3.0 提供修改后的源码和许可。前端按 AGPL-3.0 分发。安装包内 native-source 提供完整按需启动核心源码及 Linux 构建脚本。已在 Linux Chromium 测试三款游戏启动和即时存读档，未验证全流程及声音。
 
-## 行车取证 · 0.4.0
+## 行车取证 · 0.4.1
 
-[PlaidBox 安装包](pkgs/pocket.dash-0.4.0.tpkg.tar.gz) · AMD INFOZ，行驶中仅供乘客操作，驾驶员请勿观看或操作。录像剪辑、分享和举报备忘功能不限城市，与公安机关无隶属关系。没有接入官方提交接口。
+[PlaidBox 安装包](pkgs/pocket.dash-0.4.1.tpkg.tar.gz) · AMD INFOZ，行驶中仅供乘客操作，驾驶员请勿观看或操作。录像剪辑、分享和举报备忘功能不限城市，与公安机关无隶属关系。没有接入官方提交接口。
 
 乘客可提前打开[手机记点](https://helloclyde.github.io/plaidbox-apps/dash.html#mark)。点击「记录此刻」会记录手机时间，并请求一次手机定位。定位不一定是事发地点，请核实并在离开页面前复制备忘。记点不会锁定或保存录像。
 
