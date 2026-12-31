@@ -58,3 +58,9 @@ AMD INFOZ 测试版。原生 mGBA 负责运行游戏，Chromium 负责画面、�
 4. 手机保存视频，填写并复制备忘。如需举报，请通过事发地交管部门公布的渠道提交。请保留原片，并核对当地的受理范围、时限和材料要求。传到手机不会自动提交举报。
 
 本地测试版，未实车验证。包含本机核心源码、构建脚本及剪辑模块源码。剪辑使用 [Mediabunny 1.66.8](https://www.npmjs.com/package/mediabunny/v/1.66.8)（MPL-2.0），传输使用 PeerJS 及 qrcode-generator（MIT）。应用自有源码按 AGPL-3.0 发布。
+
+## 车机 WiFi 热点 1.0.4（HelloClyde 适配版）
+
+基于 [KumamotoX 1.0.3](https://github.com/KumamotoX/tesla-wifi-hotspot-plaidbox/tree/49e0cf8ce5f1babde54816c797743f24ac4079bb) 修改。仅限 INFOZ，使用 L4 伴生服务。首次在 P 档设置并保存密码，再手动开启。后续服务重启会恢复上次开关状态。优先共享车机蜂窝网络，无蜂窝路由时使用默认网络。
+
+使用独立配置和虚拟网卡，直接调用系统无线服务。固件权限及无线硬件可能限制热点启动或与 CarPlay 同时使用。尚未实车验证。与上游共用应用 ID，切换版本前请先关闭原热点。许可和第三方声明随包提供。
