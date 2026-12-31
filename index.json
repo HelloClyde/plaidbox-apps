@@ -5,11 +5,69 @@
     "name": "HelloClyde Apps",
     "maintainer": "HelloClyde",
     "homepage": "https://raw.githubusercontent.com/HelloClyde/plaidbox-apps/main",
-    "updated_at": "2026-12-31T07:50:27Z",
+    "updated_at": "2026-12-31T08:18:48Z",
     "pubkey_ecdsa_p256_pem": "-----BEGIN PUBLIC KEY-----\r\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEw2DKNZZOFGZQF7yajXf8oKpZmVin\r\nWJIu9jozHbZOpV6IaF5BYb7a76siYu6Gz8LGrk337UVFYfrQuYdHy8GvGw==\r\n-----END PUBLIC KEY-----\r\n",
     "pubkey_sha256": "ed9f19b16bb56d105a97cba7444e52f22a1436d4a6ebfad97ce8d77ededa1ab5"
   },
   "packages": [
+    {
+      "app_id": "kaiser.wifihotspot",
+      "name": "车机 WiFi 热点",
+      "launcher_title_ascii": "WiFi Hotspot",
+      "summary": "HelloClyde 适配版 · 共享车机网络，首次使用请设置密码并手动开启",
+      "category": "tools",
+      "type": "webapp",
+      "surfaces": [
+        "dock"
+      ],
+      "switch_meta": {},
+      "version": "1.0.10",
+      "glyph": "车机",
+      "color": "linear-gradient(135deg,#2563eb,#06b6d4)",
+      "icon_url": "https://raw.githubusercontent.com/HelloClyde/plaidbox-apps/main/icons/kaiser.wifihotspot.png",
+      "package_url": "https://raw.githubusercontent.com/HelloClyde/plaidbox-apps/main/pkgs/kaiser.wifihotspot-1.0.10.tpkg.tar.gz",
+      "sha256": "d328ff72dbd5e573a2fc71630089abb484369442b09c7f6d2f5f60818f4c9fc1",
+      "size_bytes": 1107709,
+      "min_os_arch": "x86_64",
+      "max_glibc": "2.34",
+      "min_store_version": "",
+      "permission_level": "L4",
+      "permissions": [
+        "net.internet",
+        "vehicle.bridge_9010",
+        "vehicle.dv_read",
+        "fs.persistent_rw",
+        "host.root_exec",
+        "host.companion_service",
+        "drive.allow_in_drive"
+      ],
+      "runtime": {
+        "allow_in_drive": true,
+        "network_mode": "internet",
+        "allowed_domains": [],
+        "cgroup_memory_mb": 512
+      },
+      "compatibility": {
+        "platforms": [
+          "infoz"
+        ],
+        "fw_min": "2024.14",
+        "fw_max": "",
+        "min_chromium": 110,
+        "vehicles": [
+          "3",
+          "y",
+          "s",
+          "x",
+          "ct"
+        ],
+        "orientations": [
+          "landscape",
+          "portrait"
+        ]
+      },
+      "changelog": "为独立热点网卡分配本地地址，保留驱动自动分配的兼容模式，增加接口并发能力诊断。"
+    },
     {
       "app_id": "kaiser.wifihotspot",
       "name": "车机 WiFi 热点",
